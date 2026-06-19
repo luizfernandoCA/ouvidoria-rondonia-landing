@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Inscrição Gratuita | Curso Ouvidoria e sua Importância para o Estado de Rondônia</title>
+    <meta
+      name="description"
+      content="Inscreva-se gratuitamente no curso Ouvidoria e sua Importância para o Estado de Rondônia, em 09 de junho de 2026, no Plenário do CREA-RO."
+    />
+    <style>
+      :root {
+        --ink: #071426;
+        --muted: #5b6678;
+        --line: #d8dee8;
+        --paper: #f4f7fb;
+        --white: #ffffff;
+        --brand: #0a63b7;
+        --brand-dark: #031326;
+        --brand-deep: #071d39;
+        --silver: #d7dde8;
+        --green: #117456;
+        --green-dark: #0b4b39;
+        --gold: #c9a04b;
+        --red: #b13d2f;
+        --blue: #0a63b7;
+        --shadow: 0 22px 60px rgba(7, 20, 38, 0.16);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        color: var(--ink);
+        background: var(--paper);
+        line-height: 1.5;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      .page-shell {
+        overflow: hidden;
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        border-bottom: 1px solid rgba(216, 222, 232, 0.8);
+        background: rgba(244, 247, 251, 0.92);
+        backdrop-filter: blur(16px);
+      }
+
+      .nav {
+        width: min(1140px, calc(100% - 32px));
+        margin: 0 auto;
+        min-height: 72px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        min-width: 0;
+      }
+
+      .brand-mark {
+        width: 54px;
+        height: 54px;
+        border-radius: 8px;
+        background: var(--brand-dark);
+        object-fit: cover;
+        object-position: center 52%;
+        border: 1px solid rgba(10, 99, 183, 0.25);
+        box-shadow: 0 8px 18px rgba(7, 20, 38, 0.14);
+        flex: 0 0 auto;
+      }
+
+      .brand span {
+        display: block;
+        font-size: 0.78rem;
+        color: var(--muted);
+      }
+
+      .brand strong {
+        display: block;
+        font-size: clamp(0.95rem, 2vw, 1.05rem);
+        line-height: 1.1;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        font-size: 0.92rem;
+        color: var(--muted);
+      }
+
+      .nav-links a:hover {
+        color: var(--brand);
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        min-height: 48px;
+        padding: 0 20px;
+        border: 0;
+        border-radius: 8px;
+        font: inherit;
+        font-weight: 800;
+        cursor: pointer;
+        transition:
+          transform 160ms ease,
+          box-shadow 160ms ease,
+          background 160ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-1px);
+      }
+
+      .button-primary {
+        background: linear-gradient(135deg, var(--brand), #074983);
+        color: var(--white);
+        box-shadow: 0 12px 24px rgba(10, 99, 183, 0.28);
+      }
+
+      .button-primary:hover {
+        background: linear-gradient(135deg, #084f91, var(--brand-dark));
+      }
+
+      .button-secondary {
+        background: var(--white);
+        color: var(--brand-dark);
+        border: 1px solid rgba(10, 99, 183, 0.18);
+      }
+
+      .hero {
+        position: relative;
+        min-height: calc(100vh - 72px);
+        display: grid;
+        align-items: end;
+        isolation: isolate;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(90deg, rgba(3, 19, 38, 0.95) 0%, rgba(3, 19, 38, 0.82) 45%, rgba(3, 19, 38, 0.36) 100%),
+          url("https://upload.wikimedia.org/wikipedia/commons/a/ae/Pal%C3%A1cio_do_Governo_de_Rond%C3%B4nia.jpg");
+        background-size: cover;
+        background-position: center;
+        z-index: -2;
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 26%;
+        background: linear-gradient(180deg, rgba(247, 245, 239, 0), var(--paper));
+        z-index: -1;
+      }
+
+      .hero-inner {
+        width: min(1140px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 76px 0 128px;
+        color: var(--white);
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        min-height: 34px;
+        padding: 6px 12px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(215, 221, 232, 0.28);
+        color: rgba(255, 255, 255, 0.94);
+        font-weight: 800;
+        font-size: 0.84rem;
+      }
+
+      .eyebrow::before {
+        content: "";
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--brand);
+      }
+
+      .hero-logo {
+        width: min(190px, 48vw);
+        aspect-ratio: 1;
+        border-radius: 8px;
+        object-fit: cover;
+        object-position: center;
+        border: 1px solid rgba(215, 221, 232, 0.22);
+        box-shadow: 0 18px 42px rgba(0, 0, 0, 0.28);
+        margin-bottom: 18px;
+      }
+
+      h1 {
+        max-width: 850px;
+        margin: 22px 0 18px;
+        font-size: clamp(2.6rem, 7vw, 5.8rem);
+        line-height: 0.96;
+        letter-spacing: 0;
+      }
+
+      .hero-copy {
+        max-width: 700px;
+        margin: 0 0 28px;
+        color: rgba(255, 255, 255, 0.88);
+        font-size: clamp(1.05rem, 2vw, 1.28rem);
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 34px;
+      }
+
+      .facts {
+        width: min(940px, 100%);
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(12px);
+      }
+
+      .fact {
+        padding: 18px;
+        border-right: 1px solid rgba(255, 255, 255, 0.16);
+      }
+
+      .fact:last-child {
+        border-right: 0;
+      }
+
+      .fact span {
+        display: block;
+        font-size: 0.76rem;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: rgba(255, 255, 255, 0.66);
+      }
+
+      .fact strong {
+        display: block;
+        margin-top: 6px;
+        font-size: 1rem;
+      }
+
+      main {
+        margin-top: -64px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .section {
+        padding: 82px 0;
+      }
+
+      .section.compact {
+        padding-top: 36px;
+      }
+
+      .container {
+        width: min(1140px, calc(100% - 32px));
+        margin: 0 auto;
+      }
+
+      .intro-band {
+        background: var(--white);
+        box-shadow: var(--shadow);
+        border-radius: 8px;
+        padding: clamp(24px, 4vw, 38px);
+        display: grid;
+        grid-template-columns: 1.35fr 0.65fr;
+        gap: 30px;
+        align-items: center;
+      }
+
+      .kicker {
+        color: var(--brand);
+        font-size: 0.8rem;
+        font-weight: 900;
+        text-transform: uppercase;
+        letter-spacing: 0.12em;
+      }
+
+      h2 {
+        margin: 10px 0 14px;
+        font-size: clamp(1.85rem, 4vw, 3rem);
+        line-height: 1.05;
+        letter-spacing: 0;
+      }
+
+      .lead {
+        color: var(--muted);
+        font-size: 1.05rem;
+        margin: 0;
+      }
+
+      .supporters {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .supporter {
+        min-height: 68px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        padding: 12px;
+        color: var(--brand-dark);
+        font-weight: 900;
+        background: #fbfcff;
+      }
+
+      .split {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: clamp(28px, 5vw, 64px);
+        align-items: start;
+      }
+
+      .sticky-note {
+        position: sticky;
+        top: 98px;
+      }
+
+      .benefits {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .benefit {
+        min-height: 180px;
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: 24px;
+      }
+
+      .benefit-icon {
+        width: 42px;
+        height: 42px;
+        border-radius: 8px;
+        display: grid;
+        place-items: center;
+        margin-bottom: 18px;
+        color: var(--white);
+        background: var(--blue);
+      }
+
+      .benefit:nth-child(2) .benefit-icon {
+        background: var(--brand-deep);
+      }
+
+      .benefit:nth-child(3) .benefit-icon {
+        background: var(--silver);
+        color: var(--brand-dark);
+      }
+
+      .benefit:nth-child(4) .benefit-icon {
+        background: var(--red);
+      }
+
+      .benefit h3,
+      .timeline-item h3 {
+        margin: 0 0 8px;
+        font-size: 1.12rem;
+      }
+
+      .benefit p,
+      .timeline-item p {
+        margin: 0;
+        color: var(--muted);
+      }
+
+      .program {
+        background:
+          linear-gradient(135deg, rgba(3, 19, 38, 0.94), rgba(7, 29, 57, 0.96)),
+          url("elo-logo.jpeg");
+        background-size: cover;
+        background-position: center;
+        color: var(--white);
+      }
+
+      .program .lead,
+      .program .kicker {
+        color: rgba(255, 255, 255, 0.76);
+      }
+
+      .timeline {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+        margin-top: 34px;
+      }
+
+      .timeline-item {
+        border: 1px solid rgba(255, 255, 255, 0.18);
+        border-radius: 8px;
+        padding: 22px;
+        background: rgba(255, 255, 255, 0.07);
+      }
+
+      .timeline-item span {
+        display: inline-flex;
+        margin-bottom: 18px;
+        color: #8fc4ff;
+        font-weight: 900;
+      }
+
+      .registration {
+        background:
+          linear-gradient(90deg, rgba(255, 255, 255, 0.92), rgba(255, 255, 255, 0.92)),
+          radial-gradient(circle at 20% 20%, rgba(10, 99, 183, 0.18), transparent 38%),
+          radial-gradient(circle at 80% 20%, rgba(215, 221, 232, 0.38), transparent 32%);
+      }
+
+      .form-wrap {
+        display: grid;
+        grid-template-columns: 0.86fr 1.14fr;
+        gap: clamp(28px, 5vw, 60px);
+        align-items: start;
+      }
+
+      .event-card {
+        background:
+          linear-gradient(180deg, rgba(3, 19, 38, 0.88), rgba(3, 19, 38, 0.96)),
+          url("elo-logo.jpeg");
+        background-size: cover;
+        background-position: center 42%;
+        color: var(--white);
+        border-radius: 8px;
+        padding: 28px;
+        box-shadow: var(--shadow);
+      }
+
+      .event-card ul {
+        padding: 0;
+        margin: 22px 0 0;
+        list-style: none;
+        display: grid;
+        gap: 14px;
+      }
+
+      .event-card li {
+        display: grid;
+        grid-template-columns: 28px 1fr;
+        gap: 12px;
+        align-items: start;
+        color: rgba(255, 255, 255, 0.84);
+      }
+
+      .event-card strong {
+        color: var(--white);
+      }
+
+      .registration-panel {
+        background: var(--white);
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        padding: clamp(22px, 4vw, 34px);
+        box-shadow: var(--shadow);
+      }
+
+      .registration-panel .button {
+        margin-top: 24px;
+      }
+
+      .form-note {
+        margin: 18px 0 0;
+        color: var(--muted);
+        font-size: 0.92rem;
+      }
+
+      .form-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .field {
+        display: grid;
+        gap: 7px;
+      }
+
+      .field.full {
+        grid-column: 1 / -1;
+      }
+
+      label {
+        color: var(--ink);
+        font-size: 0.9rem;
+        font-weight: 800;
+      }
+
+      input,
+      select {
+        width: 100%;
+        min-height: 48px;
+        border-radius: 8px;
+        border: 1px solid #cfd7e4;
+        background: #fbfcff;
+        padding: 0 14px;
+        color: var(--ink);
+        font: inherit;
+      }
+
+      input:focus,
+      select:focus {
+        outline: 3px solid rgba(10, 99, 183, 0.16);
+        border-color: var(--brand);
+      }
+
+      .consent {
+        display: grid;
+        grid-template-columns: 20px 1fr;
+        gap: 10px;
+        margin: 18px 0;
+        color: var(--muted);
+        font-size: 0.9rem;
+      }
+
+      .consent input {
+        min-height: auto;
+        margin-top: 4px;
+      }
+
+      .success {
+        display: none;
+        margin-top: 16px;
+        border-radius: 8px;
+        background: rgba(10, 99, 183, 0.09);
+        color: var(--brand-dark);
+        padding: 14px 16px;
+        font-weight: 800;
+      }
+
+      .success.is-visible {
+        display: block;
+      }
+
+      .audience {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 30px;
+      }
+
+      .pill {
+        min-height: 74px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--white);
+        display: grid;
+        place-items: center;
+        text-align: center;
+        padding: 12px;
+        font-weight: 850;
+        color: var(--brand-dark);
+      }
+
+      footer {
+        padding: 34px 0;
+        background: #031326;
+        color: rgba(255, 255, 255, 0.72);
+        font-size: 0.9rem;
+      }
+
+      footer .container {
+        display: flex;
+        justify-content: space-between;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+
+      footer a {
+        color: #8fc4ff;
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      @media (max-width: 900px) {
+        .nav-links {
+          display: none;
+        }
+
+        .hero {
+          min-height: auto;
+        }
+
+        .hero-inner {
+          padding: 86px 0 116px;
+        }
+
+        .facts,
+        .intro-band,
+        .split,
+        .form-wrap {
+          grid-template-columns: 1fr;
+        }
+
+        .facts {
+          width: 100%;
+        }
+
+        .fact {
+          border-right: 0;
+          border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+        }
+
+        .fact:last-child {
+          border-bottom: 0;
+        }
+
+        .sticky-note {
+          position: static;
+        }
+
+        .timeline,
+        .audience {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .nav {
+          width: min(100% - 24px, 1140px);
+        }
+
+        .topbar .button {
+          display: none;
+        }
+
+        .hero-inner,
+        .container {
+          width: min(100% - 24px, 1140px);
+        }
+
+        .hero::before {
+          background:
+            linear-gradient(180deg, rgba(3, 19, 38, 0.96) 0%, rgba(3, 19, 38, 0.82) 66%, rgba(3, 19, 38, 0.68) 100%),
+            url("https://upload.wikimedia.org/wikipedia/commons/a/ae/Pal%C3%A1cio_do_Governo_de_Rond%C3%B4nia.jpg");
+          background-size: cover;
+          background-position: center top;
+        }
+
+        .hero-actions .button,
+        .registration-panel .button {
+          width: 100%;
+        }
+
+        .benefits,
+        .supporters,
+        .timeline,
+        .audience,
+        .form-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .section {
+          padding: 64px 0;
+        }
+
+        footer .container {
+          display: block;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <nav class="nav" aria-label="Navegação principal">
+          <a class="brand" href="#inicio" aria-label="Ir para o início">
+            <img class="brand-mark" src="elo-logo.jpeg" alt="ELO Público & Privado" />
+            <span>
+              <strong>ELO Público & Privado</strong>
+              <span>Curso presencial gratuito</span>
+            </span>
+          </a>
+          <div class="nav-links" aria-label="Seções da página">
+            <a href="#importancia">Importância</a>
+            <a href="#programacao">Programação</a>
+            <a href="#publico">Público</a>
+          </div>
+          <a class="button button-primary" href="#inscricao">Inscrever-se</a>
+        </nav>
+      </header>
+
+      <section class="hero" id="inicio">
+        <div class="hero-inner">
+          <img class="hero-logo" src="elo-logo.jpeg" alt="ELO Público & Privado" />
+          <span class="eyebrow">Inscrição gratuita com certificado</span>
+          <h1>Curso “Ouvidoria e sua Importância para o Estado de Rondônia”</h1>
+          <p class="hero-copy">
+            Uma tarde de capacitação e debate sobre transparência, escuta cidadã e participação social
+            na administração pública de Rondônia.
+          </p>
+          <div class="hero-actions">
+            <a
+              class="button button-primary"
+              href="#inscricao"
+            >
+              Garantir minha vaga
+            </a>
+            <a class="button button-secondary" href="#programacao">Ver programação</a>
+          </div>
+          <div class="facts" aria-label="Dados principais do evento">
+            <div class="fact">
+              <span>Data</span>
+              <strong>09 de junho de 2026</strong>
+            </div>
+            <div class="fact">
+              <span>Horário</span>
+              <strong>14h00 às 19h00</strong>
+            </div>
+            <div class="fact">
+              <span>Local</span>
+              <strong>Plenário do CREA-RO</strong>
+            </div>
+            <div class="fact">
+              <span>Coordenação</span>
+              <strong>Dra. Patrícia Pimenta</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <main>
+        <section class="section compact">
+          <div class="container">
+            <div class="intro-band">
+              <div>
+                <span class="kicker">Apoio institucional</span>
+                <h2>Formação para fortalecer a atuação das Ouvidorias em Rondônia.</h2>
+                <p class="lead">
+                  O curso reúne seis palestrantes e instituições parceiras em uma agenda voltada à
+                  transparência, governança pública e melhoria do atendimento ao cidadão.
+                </p>
+              </div>
+              <div class="supporters" aria-label="Apoiadores do evento">
+                <div class="supporter">Casa Civil</div>
+                <div class="supporter">OAB/RO</div>
+                <div class="supporter">TRE/RO</div>
+                <div class="supporter">ELO Público & Privado</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="importancia">
+          <div class="container split">
+            <div class="sticky-note">
+              <span class="kicker">Por que participar</span>
+              <h2>Conteúdo técnico, prático e conectado ao interesse público.</h2>
+              <p class="lead">
+                A Ouvidoria é um canal estratégico para aproximar Estado e sociedade, qualificar
+                serviços públicos e ampliar a confiança institucional.
+              </p>
+            </div>
+            <div class="benefits">
+              <article class="benefit">
+                <div class="benefit-icon" aria-hidden="true">01</div>
+                <h3>Visão estratégica</h3>
+                <p>Compreenda o papel da Ouvidoria como instrumento de transparência e participação social.</p>
+              </article>
+              <article class="benefit">
+                <div class="benefit-icon" aria-hidden="true">02</div>
+                <h3>Capacitação aplicada</h3>
+                <p>Leve referências úteis para aprimorar rotinas, fluxos de atendimento e escuta cidadã.</p>
+              </article>
+              <article class="benefit">
+                <div class="benefit-icon" aria-hidden="true">03</div>
+                <h3>Seis palestrantes</h3>
+                <p>Acompanhe abordagens complementares sobre governança, cidadania e administração pública.</p>
+              </article>
+              <article class="benefit">
+                <div class="benefit-icon" aria-hidden="true">04</div>
+                <h3>Certificado e surpresas</h3>
+                <p>Participação gratuita, certificado ao público presente e atividades especiais durante o encontro.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section program" id="programacao">
+          <div class="container">
+            <span class="kicker">Programação</span>
+            <h2>Uma agenda objetiva para uma tarde de formação institucional.</h2>
+            <p class="lead">
+              Das 14h às 19h, o encontro combina abertura, palestras temáticas, interação com o público
+              e encerramento com certificação.
+            </p>
+            <div class="timeline" aria-label="Programação resumida">
+              <article class="timeline-item">
+                <span>14h00</span>
+                <h3>Abertura</h3>
+                <p>Recepção, contextualização do curso e apresentação da agenda.</p>
+              </article>
+              <article class="timeline-item">
+                <span>14h30</span>
+                <h3>Palestras temáticas</h3>
+                <p>Seis contribuições sobre Ouvidoria, transparência e participação social.</p>
+              </article>
+              <article class="timeline-item">
+                <span>17h30</span>
+                <h3>Debate</h3>
+                <p>Espaço de interação entre participantes, organização e palestrantes.</p>
+              </article>
+              <article class="timeline-item">
+                <span>19h00</span>
+                <h3>Encerramento</h3>
+                <p>Certificação, encaminhamentos e surpresas preparadas para os inscritos.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="publico">
+          <div class="container">
+            <span class="kicker">Público-alvo</span>
+            <h2>Para profissionais e cidadãos interessados em governança pública.</h2>
+            <p class="lead">
+              Indicado para servidores públicos, gestores, ouvidores, profissionais do sistema de justiça,
+              estudantes e pessoas interessadas em atendimento ao cidadão.
+            </p>
+            <div class="audience">
+              <div class="pill">Servidores públicos</div>
+              <div class="pill">Gestores</div>
+              <div class="pill">Ouvidores</div>
+              <div class="pill">Estudantes</div>
+              <div class="pill">Sociedade civil</div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section registration" id="inscricao">
+          <div class="container form-wrap">
+            <aside class="event-card" aria-label="Resumo da inscrição">
+              <span class="kicker">Inscrição gratuita</span>
+              <h2>Reserve sua vaga no curso.</h2>
+              <p>
+                Preencha a inscrição na própria página. As respostas serão salvas automaticamente
+                na planilha vinculada ao Google Forms.
+              </p>
+              <ul>
+                <li><span aria-hidden="true">✓</span><span><strong>Certificado</strong><br />para participantes presentes</span></li>
+                <li><span aria-hidden="true">✓</span><span><strong>Evento gratuito</strong><br />sem cobrança de taxa de inscrição</span></li>
+                <li><span aria-hidden="true">✓</span><span><strong>Vagas limitadas</strong><br />confirmação sujeita à capacidade do espaço</span></li>
+              </ul>
+            </aside>
+
+            <div class="registration-panel">
+              <span class="kicker">Formulário</span>
+              <h2>Inscreva-se agora</h2>
+              <p class="lead">
+                Ao enviar, sua inscrição entra automaticamente na planilha de respostas vinculada.
+              </p>
+              <iframe name="googleFormsTarget" title="Destino do envio da inscrição" hidden></iframe>
+              <form
+                id="registrationForm"
+                class="form-grid"
+                action="https://docs.google.com/forms/d/e/1FAIpQLSeLC_Vj7y-qUUYN8SidsE0iDIlP4o1oAmfEVNQ7Akf4qujPyA/formResponse"
+                method="post"
+                target="googleFormsTarget"
+              >
+                <div class="field full">
+                  <label for="fullName">Nome completo</label>
+                  <input id="fullName" name="entry.1244606246" type="text" autocomplete="name" required />
+                </div>
+                <div class="field">
+                  <label for="email">E-mail</label>
+                  <input id="email" name="entry.382638563" type="email" autocomplete="email" required />
+                </div>
+                <div class="field">
+                  <label for="phone">Telefone/WhatsApp</label>
+                  <input id="phone" name="entry.6135342" type="tel" autocomplete="tel" required />
+                </div>
+                <div class="field">
+                  <label for="institution">Instituição</label>
+                  <input id="institution" name="entry.1927955364" type="text" autocomplete="organization" required />
+                </div>
+                <div class="field">
+                  <label for="profile">Perfil</label>
+                  <select id="profile" name="entry.344287162" required>
+                    <option value="">Selecione</option>
+                    <option>Servidor público</option>
+                    <option>Gestor</option>
+                    <option>Ouvidor</option>
+                    <option>Estudante</option>
+                    <option>Sociedade civil</option>
+                    <option>Outro</option>
+                  </select>
+                </div>
+                <label class="consent field full">
+                  <input type="checkbox" required />
+                  <span>Autorizo o uso dos dados informados para organização da inscrição, comunicação do evento e emissão de certificado.</span>
+                </label>
+                <button class="button button-primary" type="submit">Enviar inscrição</button>
+              </form>
+              <div class="success" id="successMessage" role="status">
+                Inscrição enviada. Confira a linha nova na planilha vinculada ao formulário.
+              </div>
+              <p class="form-note">
+                Integração de teste ativa via Google Forms. Cada campo é enviado para uma coluna própria na planilha.
+              </p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <div class="container">
+          <span>Curso “Ouvidoria e sua Importância para o Estado de Rondônia” | Comissão Organizadora</span>
+          <span>
+            Imagem: Palácio do Governo de Rondônia, Filipe Mesquita de Oliveira,
+            <a href="https://commons.wikimedia.org/wiki/File:Pal%C3%A1cio_do_Governo_de_Rond%C3%B4nia.jpg" target="_blank" rel="noreferrer">Wikimedia Commons</a>.
+          </span>
+        </div>
+      </footer>
+    </div>
+    <script>
+      const registrationForm = document.querySelector("#registrationForm");
+      const successMessage = document.querySelector("#successMessage");
+
+      registrationForm.addEventListener("submit", () => {
+        window.setTimeout(() => {
+          registrationForm.reset();
+          successMessage.classList.add("is-visible");
+        }, 900);
+      });
+    </script>
+
+  </body>
+</html>
